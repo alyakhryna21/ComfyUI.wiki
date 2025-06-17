@@ -3,4 +3,4 @@ create fantacy scene inspired by malaysian folklore, myths and historical storie
 
 We choose the story of Dayang Senandung
 
-Go to the first page to read full story about Dayang Senandung
+Go to the next page to read full story about Dayang Senandung
